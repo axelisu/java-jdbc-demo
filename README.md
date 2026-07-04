@@ -8,5 +8,6 @@ Proyecto de práctica desarrollado con Java, Maven y MySQL.
 - Patrón DAO
 - Uso de PreparedStatement
 - Manejo de ResultSet
+- CRUD Básico
 - Login de usuarios
 - Organización por capas
